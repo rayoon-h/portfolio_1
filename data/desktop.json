@@ -188,7 +188,7 @@
           "icon": "assets/icons/projects/apology-simulator.svg",
           "color": "#e0457b",
           "kind": "개인 프로젝트",
-          "date": "[연도·월]",
+          "date": "2026.11",
           "role": "",
           "summary": "내가 '화난 여자친구'가 되고, LLM이 연기하는 남자친구가 진심으로 사과하는 시뮬레이션 게임. 쉽게 화가 풀리지 않는 나를 달랠 수 있을까?",
           "highlights": [
@@ -210,8 +210,14 @@
               "href": "https://github.com/rayoon-h/nvidia-ai-campus/tree/main/llm/apology-simulator"
             }
           ],
-          "thumbnail": "",
-          "images": [],
+          "thumbnail": "assets/work/apology.jpg",
+          "images": [
+            {
+              "src": "assets/work/apology.jpg",
+              "caption": "기분 풀림 지수와 남자친구의 사과, 내 마음 평가 버튼",
+              "ratio": "1639/597"
+            }
+          ],
           "number": "02"
         },
         {
@@ -224,7 +230,7 @@
           "icon": "assets/icons/projects/ai-conversation-quiz.svg",
           "color": "#22a06b",
           "kind": "개인 프로젝트",
-          "date": "[연도·월]",
+          "date": "2026.11",
           "role": "",
           "summary": "한국어 문장을 보고 외국어로 말하면, AI가 듣고 채점·교정한 뒤 모범답안 발음까지 들려주는 회화 연습 앱 (5개 언어)",
           "highlights": [
@@ -246,8 +252,29 @@
               "href": "https://github.com/rayoon-h/nvidia-ai-campus/tree/main/multimodal/ai-conversation-quiz"
             }
           ],
-          "thumbnail": "",
-          "images": []
+          "thumbnail": "assets/work/duo-english.jpg",
+          "images": [
+            {
+              "src": "assets/work/duo-english.jpg",
+              "caption": "영어: 여행 가고 싶어 → 100점",
+              "ratio": "2284/1177"
+            },
+            {
+              "src": "assets/work/duo-japanese.jpg",
+              "caption": "일본어: 교정 피드백과 한글 발음",
+              "ratio": "1939/1291"
+            },
+            {
+              "src": "assets/work/duo-chinese.jpg",
+              "caption": "중국어: 오늘 날씨가 정말 좋네요 → 100점",
+              "ratio": "1852/1311"
+            },
+            {
+              "src": "assets/work/duo-spanish.jpg",
+              "caption": "스페인어: 요즘 어떻게 지내세요 → 90점",
+              "ratio": "1899/1318"
+            }
+          ]
         },
         {
           "id": "proverb-drawing-quiz",
@@ -258,7 +285,7 @@
           "icon": "assets/icons/projects/proverb-drawing-quiz.svg",
           "color": "#3b6fd8",
           "kind": "개인 프로젝트",
-          "date": "[연도·월]",
+          "date": "2026.11",
           "role": "",
           "summary": "AI가 한국 속담을 글자 없이 그림으로만 그리면, 그림을 보고 어떤 속담인지 맞히는 텍스트→이미지 게임",
           "highlights": [
@@ -291,7 +318,7 @@
           "icon": "assets/icons/projects/paint-artist.svg",
           "color": "#f08c00",
           "kind": "개인 프로젝트",
-          "date": "[연도·월]",
+          "date": "2026.11",
           "role": "",
           "summary": "그림판으로 대충 그리면 AI가 무엇을 그렸는지 해석해서, 완성도 높은 그림으로 다시 그려 주는 앱",
           "highlights": [
@@ -311,11 +338,21 @@
               "href": "https://github.com/rayoon-h/nvidia-ai-campus/tree/main/multimodal/paint-artist"
             }
           ],
-          "thumbnail": "assets/work/paint-artist-result.jpg",
+          "thumbnail": "assets/work/artist-ai-me.jpg",
           "images": [
             {
+              "src": "assets/work/artist-monalisa.jpg",
+              "caption": "모나리자 따라 그리기 → 유화",
+              "ratio": "1090/567"
+            },
+            {
+              "src": "assets/work/artist-ai-me.jpg",
+              "caption": "'AI와 나' 낙서 → 일러스트",
+              "ratio": "1912/943"
+            },
+            {
               "src": "assets/work/paint-artist-result.jpg",
-              "caption": "결과 예시: 빨간 장화와 빗줄기를 그린 손그림 → 유화",
+              "caption": "빨간 장화와 빗줄기 → 유화",
               "ratio": "1/1"
             }
           ],
@@ -425,7 +462,7 @@
             "CVAT에서 바운딩 박스를 라벨링해 YOLO 형식으로 내보내고, COCO 사전학습 YOLO11n을 50 epoch 전이학습",
             "게임에서는 신뢰도가 가장 높은 손 하나로 컴퓨터와 승부, 학습 데이터와 같은 거울 방향으로 맞춤"
           ],
-          "result": "",
+          "result": "검증 60장 기준 mAP@50 0.938 · Precision 0.922 · Recall 0.871 (best.pt, 22 epoch)",
           "stack": [
             "CVAT",
             "YOLO11 Detect",
@@ -455,6 +492,16 @@
               "src": "assets/work/rps-dataset.png",
               "caption": "클래스별로 정리한 검증 데이터",
               "ratio": "1150/823"
+            },
+            {
+              "src": "assets/work/rps-confusion.jpg",
+              "caption": "정규화 혼동 행렬: rock 0.90 · sci 1.00 · paper 1.00",
+              "ratio": "4/3"
+            },
+            {
+              "src": "assets/work/rps-training-curves.jpg",
+              "caption": "50 epoch 학습 곡선",
+              "ratio": "2/1"
             }
           ]
         },
@@ -468,7 +515,7 @@
           "icon": "assets/icons/projects/pokemon-lookalike.svg",
           "color": "#e0457b",
           "kind": "개인 프로젝트",
-          "date": "[연도·월]",
+          "date": "2026.11",
           "role": "",
           "summary": "웹캠 속 내 얼굴을 찾아, 가장 닮은 포켓몬의 사진과 이름을 얼굴 옆에 실시간으로 띄워 주는 게임",
           "highlights": [
@@ -509,12 +556,13 @@
           "icon": "assets/icons/projects/opencv-shape-detection.svg",
           "color": "#2f9e44",
           "kind": "과정 실습",
-          "date": "[연도·월]",
+          "date": "2026.11",
           "role": "",
-          "summary": "웹캠에 비친 도형의 윤곽선을 찾아 삼각형 · 사각형 · 원으로 구분해 표시하는 고전 컴퓨터 비전 실습",
+          "summary": "웹캠에 비친 종이 도형의 윤곽선을 찾아 삼각형 · 사각형 · 원 · 하트 · 별 · 오각형으로 구분하는 고전 컴퓨터 비전 실습",
           "highlights": [
             "회색조 → 가우시안 블러 → Canny 엣지 → 바깥 윤곽선 → 면적 필터 순서의 전처리 파이프라인",
-            "다각형 근사 꼭짓점 수와 원형도(4πA/P²)로 도형 판별"
+            "다각형 근사 꼭짓점 수와 원형도(4πA/P²)로 도형 판별",
+            "기본 과제(삼각형·사각형·원)에 하트·별·오각형 판별 규칙을 직접 추가"
           ],
           "result": "",
           "stack": [
@@ -527,8 +575,14 @@
               "href": "https://github.com/rayoon-h/nvidia-ai-campus/tree/main/computer-vision/opencv-shape-detection"
             }
           ],
-          "thumbnail": "",
-          "images": [],
+          "thumbnail": "assets/work/shape.jpg",
+          "images": [
+            {
+              "src": "assets/work/shape.jpg",
+              "caption": "원·사각형·삼각형·하트 인식",
+              "ratio": "936/619"
+            }
+          ],
           "number": "10"
         }
       ]
