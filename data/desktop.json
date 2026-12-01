@@ -62,7 +62,8 @@
       "label": "CV.pdf",
       "image": "assets/icons/cv.svg",
       "action": "link",
-      "href": "https://example.com/cv.pdf"
+      "href": "",
+      "hidden": true
     },
     {
       "id": "selected-work",
@@ -293,7 +294,7 @@
             "띄어쓰기·문장부호를 무시하고 비교, 85% 이상 비슷하면 '아까워요'로 안내",
             "원래 코드의 목록 파싱 오류(번호 뒤 마침표 누락, 빈 줄)와 전역 변수 점수 공유 문제를 고쳐 사용자별 상태로 관리"
           ],
-          "result": "",
+          "result": "AI가 그린 그림 8장 — 캡션이 정답이에요. 그림만으로 속담을 알아볼 수 있게 핵심 사물(바늘·소·짚신·방울)을 또렷하게 그리도록 유도",
           "stack": [
             "OpenAI 이미지 생성",
             "Gradio",
@@ -305,8 +306,49 @@
               "href": "https://github.com/rayoon-h/nvidia-ai-campus/tree/main/multimodal/proverb-drawing-quiz"
             }
           ],
-          "thumbnail": "",
-          "images": [],
+          "thumbnail": "assets/work/proverb-baneul-dodug.jpg",
+          "images": [
+            {
+              "src": "assets/work/proverb-baneul-dodug.jpg",
+              "caption": "바늘 도둑이 소도둑 된다",
+              "ratio": "800/494"
+            },
+            {
+              "src": "assets/work/proverb-goyangi-bangul.jpg",
+              "caption": "고양이 목에 방울 달기",
+              "ratio": "795/694"
+            },
+            {
+              "src": "assets/work/proverb-goseumdochi.jpg",
+              "caption": "고슴도치도 제 새끼가 제일 곱다고 한다",
+              "ratio": "800/517"
+            },
+            {
+              "src": "assets/work/proverb-jipsin.jpg",
+              "caption": "짚신도 제짝이 있다",
+              "ratio": "800/543"
+            },
+            {
+              "src": "assets/work/proverb-baneul-sil.jpg",
+              "caption": "바늘 가는 데 실 간다",
+              "ratio": "800/603"
+            },
+            {
+              "src": "assets/work/proverb-sigeun-juk.jpg",
+              "caption": "식은 죽 먹기",
+              "ratio": "800/541"
+            },
+            {
+              "src": "assets/work/proverb-miun-ai-tteok.jpg",
+              "caption": "미운 아이 떡 하나 더 준다",
+              "ratio": "800/640"
+            },
+            {
+              "src": "assets/work/proverb-moreumyeon-yak.jpg",
+              "caption": "모르면 약이요, 아는 게 병",
+              "ratio": "800/662"
+            }
+          ],
           "number": "04"
         },
         {
