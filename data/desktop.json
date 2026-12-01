@@ -423,6 +423,10 @@
           ],
           "links": [
             {
+              "label": "Live",
+              "href": "https://rayoon-h.github.io/nvidia-ai-campus/computer-vision/maestro-rush/web/"
+            },
+            {
               "label": "코드 보기",
               "href": "https://github.com/rayoon-h/nvidia-ai-campus/tree/main/computer-vision/maestro-rush"
             }
@@ -464,6 +468,10 @@
             "Pygame"
           ],
           "links": [
+            {
+              "label": "Live",
+              "href": "https://rayoon-h.github.io/nvidia-ai-campus/computer-vision/mosquito-smash/web/"
+            },
             {
               "label": "코드 보기",
               "href": "https://github.com/rayoon-h/nvidia-ai-campus/tree/main/computer-vision/mosquito-smash"
@@ -606,6 +614,10 @@
             "NumPy"
           ],
           "links": [
+            {
+              "label": "Live",
+              "href": "https://rayoon-h.github.io/nvidia-ai-campus/computer-vision/opencv-shape-detection/web/"
+            },
             {
               "label": "코드 보기",
               "href": "https://github.com/rayoon-h/nvidia-ai-campus/tree/main/computer-vision/opencv-shape-detection"
