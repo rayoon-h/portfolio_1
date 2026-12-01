@@ -201,8 +201,8 @@ body.has-window { overflow: hidden; }
 
 /* 1단계: 분야 폴더 */
 .lib__folders {
-  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px;
-  padding: 48px 40px 56px; margin: auto 0;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px;
+  padding: 48px 32px 56px; margin: auto 0;
 }
 .lib__folder {
   display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center;

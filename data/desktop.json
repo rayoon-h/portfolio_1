@@ -105,9 +105,14 @@
       "type": "library",
       "areas": [
         {
-          "id": "multi-agent-llm",
-          "name": "Multi-Agent · LLM",
+          "id": "ai-agent",
+          "name": "AI Agent",
           "description": "여러 AI 에이전트가 협업하는 서비스"
+        },
+        {
+          "id": "llm",
+          "name": "LLM",
+          "description": "대화형 캐릭터와 프롬프트 설계"
         },
         {
           "id": "multimodal",
@@ -117,13 +122,13 @@
         {
           "id": "computer-vision",
           "name": "Computer Vision",
-          "description": "카메라로 사람과 손을 인식하는 게임·모델"
+          "description": "카메라로 사람과 손, 도형을 인식하는 게임·모델"
         }
       ],
       "projects": [
         {
           "id": "vibecast",
-          "area": "multi-agent-llm",
+          "area": "ai-agent",
           "number": "01",
           "name": "VibeCast",
           "subtitle": "멀티 에이전트 크리에이터 스튜디오",
@@ -158,6 +163,10 @@
             {
               "label": "GitHub",
               "href": "https://github.com/hyunseochae/onconc"
+            },
+            {
+              "label": "프로젝트 정리",
+              "href": "https://github.com/rayoon-h/nvidia-ai-campus/tree/main/ai-agent/vibecast"
             }
           ],
           "thumbnail": "assets/experiments/vibecast-demo.jpg",
@@ -171,24 +180,59 @@
           ]
         },
         {
+          "id": "apology-simulator",
+          "area": "llm",
+          "name": "사과 대작전",
+          "subtitle": "남자친구 사과 시뮬레이터",
+          "file": "apology_simulator.py",
+          "icon": "assets/icons/projects/apology-simulator.svg",
+          "color": "#e0457b",
+          "kind": "개인 프로젝트",
+          "date": "[연도·월]",
+          "role": "",
+          "summary": "내가 '화난 여자친구'가 되고, LLM이 연기하는 남자친구가 진심으로 사과하는 시뮬레이션 게임. 쉽게 화가 풀리지 않는 나를 달랠 수 있을까?",
+          "highlights": [
+            "매 답변에 ① 공감 ② 구체적 책임 인정 ③ 재발 방지 약속을 반드시 담도록 캐릭터 프롬프트를 규칙화",
+            "변명·책임 전가·용서 재촉·사실 지어내기를 금지 규칙으로 명시",
+            "Responses API의 previous_response_id로 대화 맥락을 이어 가고, 대사를 JSON으로 받아 안정적으로 표시",
+            "점수는 AI가 아니라 사용자가 매기도록 설계: 0점이면 이별, 100점이면 화해 엔딩",
+            "스트리밍 응답을 백그라운드 스레드로 받아 Tkinter 화면이 멈추지 않게 처리"
+          ],
+          "result": "",
+          "stack": [
+            "OpenAI Responses API",
+            "프롬프트 설계",
+            "Tkinter"
+          ],
+          "links": [
+            {
+              "label": "코드 보기",
+              "href": "https://github.com/rayoon-h/nvidia-ai-campus/tree/main/llm/apology-simulator"
+            }
+          ],
+          "thumbnail": "",
+          "images": [],
+          "number": "02"
+        },
+        {
           "id": "ai-conversation-quiz",
           "area": "multimodal",
-          "number": "02",
-          "name": "AI 회화 퀴즈",
-          "subtitle": "직접 만든 듀오링고",
+          "number": "03",
+          "name": "직접 만든 듀오링고",
+          "subtitle": "AI 외국어 회화 퀴즈",
           "file": "AI회화퀴즈.app",
           "icon": "assets/icons/projects/ai-conversation-quiz.svg",
           "color": "#22a06b",
           "kind": "개인 프로젝트",
           "date": "[연도·월]",
           "role": "",
-          "summary": "한국어 문장을 보고 외국어로 말하면, AI가 듣고 채점·교정한 뒤 모범답안 발음까지 들려주는 회화 연습 앱",
+          "summary": "한국어 문장을 보고 외국어로 말하면, AI가 듣고 채점·교정한 뒤 모범답안 발음까지 들려주는 회화 연습 앱 (5개 언어)",
           "highlights": [
             "음성 → 텍스트 → 평가 → 음성의 멀티모달 파이프라인: STT(gpt-4o-mini-transcribe) → LLM 채점·교정 → TTS 모범답안",
+            "영어 · 중국어 · 스페인어 · 일본어 · 프랑스어 지원. 언어별로 따로 있던 앱 4개를 언어 선택 앱 하나로 합치고 영어를 추가",
+            "언어별 채점 기준을 프롬프트로 설계 (관사·양사·조사·성수 일치 등), 일본어·프랑스어는 한글 발음 표기",
             "생활 주제 10개를 겹치지 않게 돌며 문제와 모범답안을 JSON으로 동시 생성",
-            "언어별 평가 기준을 프롬프트로 설계: 중국어 · 스페인어 · 일본어 · 프랑스어, 일·프는 한글 발음 표기 추가",
-            "음성 인식 결과만으로 채점하므로 발음·성조는 평가에서 제외해 공정성 기준을 명시",
-            "Gradio로 녹음 · 점수 · 피드백 · 발음 듣기 UI 구성"
+            "음성 인식 결과만으로 채점하므로 발음·억양은 평가에서 제외해 공정성 기준을 명시"
           ],
           "result": "",
           "stack": [
@@ -196,14 +240,91 @@
             "Gradio",
             "Python"
           ],
-          "links": [],
+          "links": [
+            {
+              "label": "코드 보기",
+              "href": "https://github.com/rayoon-h/nvidia-ai-campus/tree/main/multimodal/ai-conversation-quiz"
+            }
+          ],
           "thumbnail": "",
           "images": []
         },
         {
+          "id": "proverb-drawing-quiz",
+          "area": "multimodal",
+          "name": "속담 그림 퀴즈",
+          "subtitle": "속담을 그림으로",
+          "file": "app.py",
+          "icon": "assets/icons/projects/proverb-drawing-quiz.svg",
+          "color": "#3b6fd8",
+          "kind": "개인 프로젝트",
+          "date": "[연도·월]",
+          "role": "",
+          "summary": "AI가 한국 속담을 글자 없이 그림으로만 그리면, 그림을 보고 어떤 속담인지 맞히는 텍스트→이미지 게임",
+          "highlights": [
+            "속담 100개 중 하나를 gpt-image-1-mini가 흰 배경 흑백 스케치로, 글자 없이 그리도록 프롬프트 설계",
+            "띄어쓰기·문장부호를 무시하고 비교, 85% 이상 비슷하면 '아까워요'로 안내",
+            "원래 코드의 목록 파싱 오류(번호 뒤 마침표 누락, 빈 줄)와 전역 변수 점수 공유 문제를 고쳐 사용자별 상태로 관리"
+          ],
+          "result": "",
+          "stack": [
+            "OpenAI 이미지 생성",
+            "Gradio",
+            "Python"
+          ],
+          "links": [
+            {
+              "label": "코드 보기",
+              "href": "https://github.com/rayoon-h/nvidia-ai-campus/tree/main/multimodal/proverb-drawing-quiz"
+            }
+          ],
+          "thumbnail": "",
+          "images": [],
+          "number": "04"
+        },
+        {
+          "id": "paint-artist",
+          "area": "multimodal",
+          "name": "그림판 아티스트",
+          "subtitle": "대충 그린 그림을 작품으로",
+          "file": "app.py",
+          "icon": "assets/icons/projects/paint-artist.svg",
+          "color": "#f08c00",
+          "kind": "개인 프로젝트",
+          "date": "[연도·월]",
+          "role": "",
+          "summary": "그림판으로 대충 그리면 AI가 무엇을 그렸는지 해석해서, 완성도 높은 그림으로 다시 그려 주는 앱",
+          "highlights": [
+            "2단계 멀티모달 파이프라인: 비전 모델이 손그림을 해석해 '화가에게 줄 지시서'를 쓰고 → 이미지 생성 모델이 새로 그림",
+            "이미지를 바로 바꾸지 않고 언어로 한 번 정리해서, 대충 그린 선도 의도에 맞게 해석되도록 설계",
+            "브라우저에서 바로 그리는 스케치패드, 스타일 선택(유화·수채화·동화책·사진), AI가 쓴 지시서 함께 보기"
+          ],
+          "result": "",
+          "stack": [
+            "gpt-4o-mini Vision",
+            "gpt-image-1-mini",
+            "Gradio"
+          ],
+          "links": [
+            {
+              "label": "코드 보기",
+              "href": "https://github.com/rayoon-h/nvidia-ai-campus/tree/main/multimodal/paint-artist"
+            }
+          ],
+          "thumbnail": "assets/work/paint-artist-result.jpg",
+          "images": [
+            {
+              "src": "assets/work/paint-artist-result.jpg",
+              "caption": "결과 예시: 빨간 장화와 빗줄기를 그린 손그림 → 유화",
+              "ratio": "1/1"
+            }
+          ],
+          "number": "05"
+        },
+        {
           "id": "maestro-rush",
           "area": "computer-vision",
-          "number": "03",
+          "number": "06",
           "name": "MAESTRO RUSH",
           "subtitle": "웹캠 오케스트라 지휘 리듬 게임",
           "file": "maestro_rush.py",
@@ -227,7 +348,12 @@
             "Pygame",
             "NumPy"
           ],
-          "links": [],
+          "links": [
+            {
+              "label": "코드 보기",
+              "href": "https://github.com/rayoon-h/nvidia-ai-campus/tree/main/computer-vision/maestro-rush"
+            }
+          ],
           "thumbnail": "assets/experiments/maestro-rush-play.jpg",
           "images": [
             {
@@ -241,7 +367,7 @@
         {
           "id": "mosquito-smash",
           "area": "computer-vision",
-          "number": "04",
+          "number": "07",
           "name": "MOSQUITO SMASH",
           "subtitle": "웹캠 모기잡기 아케이드",
           "file": "mosquito_smash.py",
@@ -264,7 +390,12 @@
             "OpenCV",
             "Pygame"
           ],
-          "links": [],
+          "links": [
+            {
+              "label": "코드 보기",
+              "href": "https://github.com/rayoon-h/nvidia-ai-campus/tree/main/computer-vision/mosquito-smash"
+            }
+          ],
           "thumbnail": "assets/experiments/mosquito-smash-play.jpg",
           "images": [
             {
@@ -278,7 +409,7 @@
         {
           "id": "rps-cam",
           "area": "computer-vision",
-          "number": "05",
+          "number": "08",
           "name": "웹캠 가위바위보",
           "subtitle": "Object Detection 게임",
           "file": "rps_cam.py",
@@ -289,10 +420,10 @@
           "role": "",
           "summary": "웹캠에 손 모양을 보여 주면 직접 학습한 객체 탐지 모델이 가위·바위·보를 알아보고 컴퓨터와 한 판 겨루는 게임",
           "highlights": [
-            "직접 촬영한 손 이미지를 CVAT에서 rock · paper · sci 3개 클래스 바운딩 박스로 라벨링",
-            "YOLO 형식으로 train / val / test를 나눈 데이터셋(data.yaml)을 만들어 YOLO11 객체 탐지 모델을 학습, best.pt 가중치 생성",
-            "프레임마다 탐지해 신뢰도가 가장 높은 손 하나를 선택, 컴퓨터 무작위 선택과 승패 판정",
-            "OpenCV로 탐지 박스와 결과를 실시간 표시, SPACE로 한 판"
+            "데이터 수집부터 게임까지 파이프라인 전체를 직접 구현: 촬영 → 분할 → CVAT 라벨링 → 학습 → 예측 → 게임",
+            "웹캠 자동 촬영으로 rock · paper · sci 클래스별 100장 수집, train 80% / val 20% 분할",
+            "CVAT에서 바운딩 박스를 라벨링해 YOLO 형식으로 내보내고, COCO 사전학습 YOLO11n을 50 epoch 전이학습",
+            "게임에서는 신뢰도가 가장 높은 손 하나로 컴퓨터와 승부, 학습 데이터와 같은 거울 방향으로 맞춤"
           ],
           "result": "",
           "stack": [
@@ -301,7 +432,12 @@
             "OpenCV",
             "Python"
           ],
-          "links": [],
+          "links": [
+            {
+              "label": "코드 보기",
+              "href": "https://github.com/rayoon-h/nvidia-ai-campus/tree/main/computer-vision/rps-yolo"
+            }
+          ],
           "thumbnail": "assets/experiments/rps-cvat-labeling.jpg",
           "images": [
             {
@@ -325,7 +461,7 @@
         {
           "id": "pokemon-lookalike",
           "area": "computer-vision",
-          "number": "06",
+          "number": "09",
           "name": "나와 닮은 포켓몬",
           "subtitle": "나는 어떤 포켓몬을 닮았을까?",
           "file": "pokemon_lookalike.ipynb",
@@ -336,19 +472,24 @@
           "role": "",
           "summary": "웹캠 속 내 얼굴을 찾아, 가장 닮은 포켓몬의 사진과 이름을 얼굴 옆에 실시간으로 띄워 주는 게임",
           "highlights": [
-            "Colab에서 ImageNet 사전학습 ResNet18을 포켓몬 이미지로 전이학습하고 데이터 증강을 적용, pokemon_resnet18.pth로 저장",
-            "OpenCV YuNet(ONNX) 얼굴 검출로 웹캠 속 얼굴 위치를 찾고, 얼굴 영역을 분류 모델에 넣어 가장 닮은 포켓몬 예측",
-            "얼굴 옆에 포켓몬 이미지 · 도감 번호 · 이름을 실시간으로 표시, 사진 한 장 모드와 스크린샷 저장 지원",
-            "[정확도 · 클래스 수 등 결과]"
+            "Colab에서 ImageNet 사전학습 ResNet18을 2단계로 전이학습: ① fc만 교체·학습 → ② layer4까지 풀어 미세조정",
+            "좌우 반전·회전·확대/축소·밝기 데이터 증강 적용 (train에만)",
+            "포켓몬 그림만으로 학습해 사람 얼굴이 몇몇 포켓몬으로 쏠리는 문제를, CelebA 얼굴 1,500장으로 구한 점수 분포로 보정",
+            "OpenCV YuNet으로 얼굴을 찾고, 최근 5프레임 점수를 평균 내서 결과가 덜 흔들리게 실시간 표시"
           ],
-          "result": "",
+          "result": "포켓몬 1,025종 분류 test top-1 78.9% · top-5 89.4%",
           "stack": [
             "PyTorch",
             "ResNet18 전이학습",
             "OpenCV YuNet",
             "Colab"
           ],
-          "links": [],
+          "links": [
+            {
+              "label": "코드 보기",
+              "href": "https://github.com/rayoon-h/nvidia-ai-campus/tree/main/computer-vision/pokemon-lookalike"
+            }
+          ],
           "thumbnail": "assets/experiments/pokemon-lookalike-demo.jpg",
           "images": [
             {
@@ -358,6 +499,37 @@
               "ratio": "16/9"
             }
           ]
+        },
+        {
+          "id": "opencv-shape-detection",
+          "area": "computer-vision",
+          "name": "OpenCV 도형 인식",
+          "subtitle": "딥러닝 없이 영상 처리로",
+          "file": "shape_detection.py",
+          "icon": "assets/icons/projects/opencv-shape-detection.svg",
+          "color": "#2f9e44",
+          "kind": "과정 실습",
+          "date": "[연도·월]",
+          "role": "",
+          "summary": "웹캠에 비친 도형의 윤곽선을 찾아 삼각형 · 사각형 · 원으로 구분해 표시하는 고전 컴퓨터 비전 실습",
+          "highlights": [
+            "회색조 → 가우시안 블러 → Canny 엣지 → 바깥 윤곽선 → 면적 필터 순서의 전처리 파이프라인",
+            "다각형 근사 꼭짓점 수와 원형도(4πA/P²)로 도형 판별"
+          ],
+          "result": "",
+          "stack": [
+            "OpenCV",
+            "NumPy"
+          ],
+          "links": [
+            {
+              "label": "코드 보기",
+              "href": "https://github.com/rayoon-h/nvidia-ai-campus/tree/main/computer-vision/opencv-shape-detection"
+            }
+          ],
+          "thumbnail": "",
+          "images": [],
+          "number": "10"
         }
       ]
     },
