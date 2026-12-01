@@ -248,7 +248,8 @@ function showWindow(win, view) {
     els.win.classList.add('is-open');
     els.scrim.classList.add('is-open');
     document.body.classList.add('has-window');
-    els.winClose.focus({ preventScroll: true });
+    // 키보드·클릭으로 연 경우에만 닫기 버튼에 포커스 (주소로 바로 들어온 경우는 생략)
+    if (lastFocus && lastFocus !== document.body) els.winClose.focus({ preventScroll: true });
   }
 }
 
