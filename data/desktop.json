@@ -1,0 +1,410 @@
+{
+  "site": {
+    "name": "Rayoon Hyung",
+    "title": "Rayoon Hyung 형나윤 — AI PM",
+    "email": "rayoon.hyung@gmail.com"
+  },
+  "menu": [
+    {
+      "label": "소개",
+      "open": "about"
+    },
+    {
+      "label": "작업",
+      "open": "selected-work"
+    },
+    {
+      "label": "연락",
+      "href": "mailto:rayoon.hyung@gmail.com"
+    }
+  ],
+  "wallpaper": {
+    "type": "gradient",
+    "value": "linear-gradient(180deg, #f2c40f 0%, #f7931e 42%, #ff2a00 100%)"
+  },
+  "wallpaperPresets": [
+    {
+      "name": "선셋",
+      "type": "gradient",
+      "value": "linear-gradient(180deg, #f2c40f 0%, #f7931e 42%, #ff2a00 100%)"
+    },
+    {
+      "name": "스카이",
+      "type": "color",
+      "value": "#6aaaf0"
+    },
+    {
+      "name": "민트",
+      "type": "gradient",
+      "value": "linear-gradient(160deg, #c7f0e0 0%, #3fb68e 100%)"
+    },
+    {
+      "name": "나이트",
+      "type": "gradient",
+      "value": "linear-gradient(180deg, #1e1b4b 0%, #5b21b6 100%)"
+    },
+    {
+      "name": "페이퍼",
+      "type": "color",
+      "value": "#efe9df"
+    }
+  ],
+  "icons": [
+    {
+      "id": "about",
+      "label": "About me.rtf",
+      "image": "assets/icons/about.svg",
+      "action": "window",
+      "window": "about"
+    },
+    {
+      "id": "cv",
+      "label": "CV.pdf",
+      "image": "assets/icons/cv.svg",
+      "action": "link",
+      "href": "https://example.com/cv.pdf"
+    },
+    {
+      "id": "selected-work",
+      "label": "Selected Work",
+      "image": "assets/icons/folder.svg",
+      "action": "window",
+      "window": "selected-work"
+    },
+    {
+      "id": "sticker",
+      "label": "sticker.gif",
+      "image": "assets/icons/sticker.svg",
+      "action": "none",
+      "tilt": -8
+    },
+    {
+      "id": "experiments",
+      "label": "Experiments",
+      "image": "assets/icons/experiments.svg",
+      "action": "window",
+      "window": "experiments"
+    }
+  ],
+  "windows": {
+    "about": {
+      "title": "About me",
+      "size": "small",
+      "type": "text",
+      "body": [
+        "문제를 정의하고, AI로 풀 수 있는 형태로 설계해, 실제로 돌아가는 서비스까지 만드는 AI PM입니다.",
+        "NVIDIA AI Campus · K-디지털 트레이닝 AI코어 엔지니어 AX과정",
+        "메일: {email}"
+      ],
+      "heading": "Rayoon Hyung 형나윤",
+      "subheading": "AI PM"
+    },
+    "selected-work": {
+      "title": "Selected Work",
+      "size": "large",
+      "type": "library",
+      "areas": [
+        {
+          "id": "multi-agent-llm",
+          "name": "Multi-Agent · LLM",
+          "description": "여러 AI 에이전트가 협업하는 서비스"
+        },
+        {
+          "id": "multimodal",
+          "name": "Multimodal",
+          "description": "음성·텍스트·이미지를 함께 다루는 AI"
+        },
+        {
+          "id": "computer-vision",
+          "name": "Computer Vision",
+          "description": "카메라로 사람과 손을 인식하는 게임·모델"
+        }
+      ],
+      "projects": [
+        {
+          "id": "vibecast",
+          "area": "multi-agent-llm",
+          "number": "01",
+          "name": "VibeCast",
+          "subtitle": "멀티 에이전트 크리에이터 스튜디오",
+          "file": "VibeCast.app",
+          "icon": "assets/icons/projects/vibecast.svg",
+          "color": "#ff5a1f",
+          "kind": "팀 프로젝트 · 5인 · 팀장",
+          "date": "2026.11",
+          "role": "팀장 · Discovery 담당 (트렌드 소재 발굴, 레퍼런스 영상 추천)",
+          "summary": "트렌드 탐색부터 흥행 분석, 촬영 대본, 리스크 진단까지 5개 AI 에이전트가 협업하는 크리에이터 기획 서비스",
+          "highlights": [
+            "LangGraph로 5개 에이전트(Total Trend · YouTube Trend · Analysis · Script · Risk)를 연결, 2가지 탐색 경로와 사용자 선택 단계(Human-in-the-loop) 설계",
+            "YouTube Data API · Google 뉴스 · Trends를 병렬 수집하고 LLM으로 소재를 정제, 근거 ID 매핑으로 실제 출처 링크까지 표시",
+            "4계층 오리지널 크리에이터 필터: 양산형 채널 차단 → 구독자 규모별 점수 보정 → 썸네일 VLM 검증 → 부족분 자동 보강",
+            "키프레임(5초당 1장, 최대 180장) VLM 병렬 분석 + 자막·댓글로 흥행 구조, 스토리보드, 촬영 대본 PDF 생성",
+            "Next.js ⇄ FastAPI SSE 실시간 진행률, Docker Compose 배포"
+          ],
+          "result": "분석 파이프라인 약 160초 → 42초 (약 4배 단축) · 대본 작성 시간 약 90% 단축 (발표 기준)",
+          "stack": [
+            "LangGraph",
+            "FastAPI",
+            "OpenAI LLM·VLM",
+            "YouTube Data API",
+            "Next.js",
+            "Docker"
+          ],
+          "links": [
+            {
+              "label": "Live",
+              "href": "https://onconc.isitsoft.kr"
+            },
+            {
+              "label": "GitHub",
+              "href": "https://github.com/hyunseochae/onconc"
+            }
+          ],
+          "thumbnail": "assets/experiments/vibecast-demo.jpg",
+          "images": [
+            {
+              "video": "assets/experiments/vibecast-demo.mp4",
+              "poster": "assets/experiments/vibecast-demo.jpg",
+              "caption": "서비스 시연 (트렌드 추천 → 분석 리포트)",
+              "ratio": "16/9"
+            }
+          ]
+        },
+        {
+          "id": "ai-conversation-quiz",
+          "area": "multimodal",
+          "number": "02",
+          "name": "AI 회화 퀴즈",
+          "subtitle": "직접 만든 듀오링고",
+          "file": "AI회화퀴즈.app",
+          "icon": "assets/icons/projects/ai-conversation-quiz.svg",
+          "color": "#22a06b",
+          "kind": "개인 프로젝트",
+          "date": "[연도·월]",
+          "role": "",
+          "summary": "한국어 문장을 보고 외국어로 말하면, AI가 듣고 채점·교정한 뒤 모범답안 발음까지 들려주는 회화 연습 앱",
+          "highlights": [
+            "음성 → 텍스트 → 평가 → 음성의 멀티모달 파이프라인: STT(gpt-4o-mini-transcribe) → LLM 채점·교정 → TTS 모범답안",
+            "생활 주제 10개를 겹치지 않게 돌며 문제와 모범답안을 JSON으로 동시 생성",
+            "언어별 평가 기준을 프롬프트로 설계: 중국어 · 스페인어 · 일본어 · 프랑스어, 일·프는 한글 발음 표기 추가",
+            "음성 인식 결과만으로 채점하므로 발음·성조는 평가에서 제외해 공정성 기준을 명시",
+            "Gradio로 녹음 · 점수 · 피드백 · 발음 듣기 UI 구성"
+          ],
+          "result": "",
+          "stack": [
+            "OpenAI STT · LLM · TTS",
+            "Gradio",
+            "Python"
+          ],
+          "links": [],
+          "thumbnail": "",
+          "images": []
+        },
+        {
+          "id": "maestro-rush",
+          "area": "computer-vision",
+          "number": "03",
+          "name": "MAESTRO RUSH",
+          "subtitle": "웹캠 오케스트라 지휘 리듬 게임",
+          "file": "maestro_rush.py",
+          "icon": "assets/icons/projects/maestro-rush.svg",
+          "color": "#c08a1e",
+          "kind": "개인 프로젝트",
+          "date": "2026.11",
+          "role": "",
+          "summary": "손을 들어 현악·금관·합주·쉼을 지휘하고, 박자에 맞을수록 높은 점수를 받는 리듬 게임",
+          "highlights": [
+            "YOLO11 Pose로 어깨·손목 키포인트를 읽어 손 높이로 4가지 지휘 동작 분류 (어깨너비 비례 여유값, 2프레임 안정화)",
+            "BPM 기반 큐 스케줄과 타이밍 오차로 PERFECT · GREAT · GOOD 판정, 콤보와 관객 호응도",
+            "포즈 추론을 백그라운드 스레드로 분리해 60FPS 화면 유지",
+            "현악·금관·플루트 음색과 오리지널 멜로디를 NumPy로 직접 합성",
+            "카메라 없이도 되는 키보드 모드, 영상 미저장, 규칙 셀프 테스트"
+          ],
+          "result": "",
+          "stack": [
+            "YOLO11 Pose",
+            "OpenCV",
+            "Pygame",
+            "NumPy"
+          ],
+          "links": [],
+          "thumbnail": "assets/experiments/maestro-rush-play.jpg",
+          "images": [
+            {
+              "video": "assets/experiments/maestro-rush-play.mp4",
+              "poster": "assets/experiments/maestro-rush-play.jpg",
+              "caption": "플레이 영상",
+              "ratio": "16/9"
+            }
+          ]
+        },
+        {
+          "id": "mosquito-smash",
+          "area": "computer-vision",
+          "number": "04",
+          "name": "MOSQUITO SMASH",
+          "subtitle": "웹캠 모기잡기 아케이드",
+          "file": "mosquito_smash.py",
+          "icon": "assets/icons/projects/mosquito-smash.svg",
+          "color": "#0e9fb3",
+          "kind": "개인 프로젝트",
+          "date": "2026.11",
+          "role": "",
+          "summary": "웹캠 앞에서 손을 휘둘러 화면 속 모기를 잡는 60초 아케이드 게임",
+          "highlights": [
+            "YOLO11 Pose 손목 좌표를 거울 반전해 화면 위 커서로 사용",
+            "손목의 이동 경로(선분)와 모기 사이 거리로 충돌 판정, 빠른 스윙도 놓치지 않음",
+            "포즈를 잃었다 다시 잡을 때 튀는 좌표 무시, 손별 쿨다운으로 중복 판정 방지",
+            "일반 · 빠른 · 골드 모기, 콤보 배수, 목숨 6개",
+            "카메라 스레드 분리, 마우스·키보드 대체 입력, 셀프 테스트"
+          ],
+          "result": "",
+          "stack": [
+            "YOLO11 Pose",
+            "OpenCV",
+            "Pygame"
+          ],
+          "links": [],
+          "thumbnail": "assets/experiments/mosquito-smash-play.jpg",
+          "images": [
+            {
+              "video": "assets/experiments/mosquito-smash-play.mp4",
+              "poster": "assets/experiments/mosquito-smash-play.jpg",
+              "caption": "플레이 영상",
+              "ratio": "16/9"
+            }
+          ]
+        },
+        {
+          "id": "rps-cam",
+          "area": "computer-vision",
+          "number": "05",
+          "name": "웹캠 가위바위보",
+          "subtitle": "Object Detection 게임",
+          "file": "rps_cam.py",
+          "icon": "assets/icons/projects/rps-cam.svg",
+          "color": "#7c5cff",
+          "kind": "개인 프로젝트",
+          "date": "2026.11",
+          "role": "",
+          "summary": "웹캠에 손 모양을 보여 주면 직접 학습한 객체 탐지 모델이 가위·바위·보를 알아보고 컴퓨터와 한 판 겨루는 게임",
+          "highlights": [
+            "직접 촬영한 손 이미지를 CVAT에서 rock · paper · sci 3개 클래스 바운딩 박스로 라벨링",
+            "YOLO 형식으로 train / val / test를 나눈 데이터셋(data.yaml)을 만들어 YOLO11 객체 탐지 모델을 학습, best.pt 가중치 생성",
+            "프레임마다 탐지해 신뢰도가 가장 높은 손 하나를 선택, 컴퓨터 무작위 선택과 승패 판정",
+            "OpenCV로 탐지 박스와 결과를 실시간 표시, SPACE로 한 판"
+          ],
+          "result": "",
+          "stack": [
+            "CVAT",
+            "YOLO11 Detect",
+            "OpenCV",
+            "Python"
+          ],
+          "links": [],
+          "thumbnail": "assets/experiments/rps-cvat-labeling.jpg",
+          "images": [
+            {
+              "video": "assets/experiments/rps-cvat-labeling.mp4",
+              "poster": "assets/experiments/rps-cvat-labeling.jpg",
+              "caption": "CVAT 라벨링 과정",
+              "ratio": "16/9"
+            },
+            {
+              "src": "assets/work/rps-cvat-task.png",
+              "caption": "CVAT 학습용 작업 (240프레임)",
+              "ratio": "1708/910"
+            },
+            {
+              "src": "assets/work/rps-dataset.png",
+              "caption": "클래스별로 정리한 검증 데이터",
+              "ratio": "1150/823"
+            }
+          ]
+        },
+        {
+          "id": "pokemon-lookalike",
+          "area": "computer-vision",
+          "number": "06",
+          "name": "나와 닮은 포켓몬",
+          "subtitle": "나는 어떤 포켓몬을 닮았을까?",
+          "file": "pokemon_lookalike.ipynb",
+          "icon": "assets/icons/projects/pokemon-lookalike.svg",
+          "color": "#e0457b",
+          "kind": "개인 프로젝트",
+          "date": "[연도·월]",
+          "role": "",
+          "summary": "웹캠 속 내 얼굴을 찾아, 가장 닮은 포켓몬의 사진과 이름을 얼굴 옆에 실시간으로 띄워 주는 게임",
+          "highlights": [
+            "Colab에서 ImageNet 사전학습 ResNet18을 포켓몬 이미지로 전이학습하고 데이터 증강을 적용, pokemon_resnet18.pth로 저장",
+            "OpenCV YuNet(ONNX) 얼굴 검출로 웹캠 속 얼굴 위치를 찾고, 얼굴 영역을 분류 모델에 넣어 가장 닮은 포켓몬 예측",
+            "얼굴 옆에 포켓몬 이미지 · 도감 번호 · 이름을 실시간으로 표시, 사진 한 장 모드와 스크린샷 저장 지원",
+            "[정확도 · 클래스 수 등 결과]"
+          ],
+          "result": "",
+          "stack": [
+            "PyTorch",
+            "ResNet18 전이학습",
+            "OpenCV YuNet",
+            "Colab"
+          ],
+          "links": [],
+          "thumbnail": "assets/experiments/pokemon-lookalike-demo.jpg",
+          "images": [
+            {
+              "video": "assets/experiments/pokemon-lookalike-demo.mp4",
+              "poster": "assets/experiments/pokemon-lookalike-demo.jpg",
+              "caption": "웹캠 실시간 추론 데모",
+              "ratio": "16/9"
+            }
+          ]
+        }
+      ]
+    },
+    "experiments": {
+      "title": "Experiments",
+      "size": "large",
+      "type": "gallery",
+      "items": [
+        {
+          "video": "assets/experiments/vibecast-demo.mp4",
+          "poster": "assets/experiments/vibecast-demo.jpg",
+          "caption": "VibeCast 서비스 시연",
+          "ratio": "16/9",
+          "project": "vibecast"
+        },
+        {
+          "video": "assets/experiments/maestro-rush-play.mp4",
+          "poster": "assets/experiments/maestro-rush-play.jpg",
+          "caption": "MAESTRO RUSH 플레이",
+          "ratio": "16/9",
+          "project": "maestro-rush"
+        },
+        {
+          "video": "assets/experiments/mosquito-smash-play.mp4",
+          "poster": "assets/experiments/mosquito-smash-play.jpg",
+          "caption": "MOSQUITO SMASH 플레이",
+          "ratio": "16/9",
+          "project": "mosquito-smash"
+        },
+        {
+          "video": "assets/experiments/pokemon-lookalike-demo.mp4",
+          "poster": "assets/experiments/pokemon-lookalike-demo.jpg",
+          "caption": "나와 닮은 포켓몬 데모",
+          "ratio": "16/9",
+          "project": "pokemon-lookalike"
+        },
+        {
+          "video": "assets/experiments/rps-cvat-labeling.mp4",
+          "poster": "assets/experiments/rps-cvat-labeling.jpg",
+          "caption": "가위바위보 CVAT 라벨링",
+          "ratio": "16/9",
+          "project": "rps-cam"
+        }
+      ]
+    }
+  },
+  "features": {
+    "adminPreview": true
+  }
+}
