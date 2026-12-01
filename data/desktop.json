@@ -59,11 +59,10 @@
     },
     {
       "id": "cv",
-      "label": "CV.pdf",
+      "label": "CV",
       "image": "assets/icons/cv.svg",
       "action": "link",
-      "href": "",
-      "hidden": true
+      "href": "https://www.linkedin.com/in/rayoon-hyung/"
     },
     {
       "id": "selected-work",
