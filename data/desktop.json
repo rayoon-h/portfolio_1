@@ -234,14 +234,27 @@
               "wide": true
             },
             {
-              "src": "assets/work/receipt-1.jpg",
-              "caption": "입력 예시 1 (개인·결제 정보 가림)",
-              "ratio": "1100/1512"
+              "src": "assets/work/receipt-confirmed.jpg",
+              "caption": "검수 완료 — 두 장 모두 '확인' 상태",
+              "ratio": "1891/1116",
+              "wide": true
             },
             {
-              "src": "assets/work/receipt-2.jpg",
-              "caption": "입력 예시 2 (개인·결제 정보 가림)",
-              "ratio": "899/1600"
+              "src": "assets/work/receipt-pdf-summary.png",
+              "caption": "내보낸 PDF 1쪽 — 요약 표와 총합계",
+              "ratio": "995/430",
+              "wide": true
+            },
+            {
+              "src": "assets/work/receipt-excel-summary.png",
+              "caption": "내보낸 Excel — 요약 시트 (SUM 합계 행)",
+              "ratio": "900/204",
+              "wide": true
+            },
+            {
+              "src": "assets/work/receipt-pdf-detail.jpg",
+              "caption": "PDF 영수증별 쪽 — 품목 표 + 원본 사진 (정보 가림)",
+              "ratio": "995/1260"
             }
           ],
           "number": "02"
