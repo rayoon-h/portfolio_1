@@ -604,7 +604,7 @@ function renderProject(p, area) {
   if (p.images && p.images.length) {
     const imgs = el('div', 'lib__images' + (p.images.length === 1 ? ' is-single' : ''));
     for (const im of p.images) {
-      const fig = el('figure');
+      const fig = el('figure', im.wide ? 'is-wide' : '');
       fig.append(media(im));
       if (im.caption) fig.append(el('figcaption', '', im.caption));
       imgs.append(fig);

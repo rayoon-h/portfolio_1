@@ -187,7 +187,7 @@
           "file": "main.py",
           "icon": "assets/icons/projects/receipt-ocr.svg",
           "color": "#1f4fd8",
-          "kind": "데스크톱 앱 · AI 코딩 에이전트 협업",
+          "kind": "과정 실습 → 개인 완성 · 데스크톱 앱",
           "date": "2026.12",
           "role": "",
           "summary": "영수증 사진을 AI가 읽어 상호명·날짜·품목·금액을 구조화하고, 사람이 검수한 뒤 회사에 낼 PDF·Excel로 내보내는 데스크톱 프로그램",
@@ -199,7 +199,7 @@
             "ZIP 경로 조작 차단·용량 제한, API 키는 메모리에만 보관, wx 비의존 로직 분리 후 pytest 35개(외부 API mock)",
             "SPEC.md(단계별 명세)와 CLAUDE.md(작업 규칙)를 먼저 쓰고 AI 코딩 에이전트에게 단계별 구현을 맡겨 검수"
           ],
-          "result": "",
+          "result": "품명과 숫자가 한 줄씩 어긋나게 인쇄된 영수증도 10개 품목을 바르게 짝지어 합계 일치 · 확신 없는 사업자번호 자리는 ?로 남기고 경고",
           "stack": [
             "OpenAI Vision",
             "Structured Outputs",
@@ -219,8 +219,20 @@
               "href": "https://github.com/rayoon-h/nvidia-ai-campus/blob/main/ai-agent/receipt-ocr/SPEC.md"
             }
           ],
-          "thumbnail": "assets/work/receipt-1.jpg",
+          "thumbnail": "assets/work/receipt-review-warning.jpg",
           "images": [
+            {
+              "src": "assets/work/receipt-review-warning.jpg",
+              "caption": "검토 화면 — 어긋난 줄도 바르게 짝지음, 못 읽은 자리는 ?로 경고",
+              "ratio": "1885/1125",
+              "wide": true
+            },
+            {
+              "src": "assets/work/receipt-review-ok.jpg",
+              "caption": "세트 메뉴 하위 항목까지 읽어 합계 일치",
+              "ratio": "1884/1122",
+              "wide": true
+            },
             {
               "src": "assets/work/receipt-1.jpg",
               "caption": "입력 예시 1 (개인·결제 정보 가림)",

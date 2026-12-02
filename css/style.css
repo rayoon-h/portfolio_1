@@ -283,6 +283,7 @@ body.has-window { overflow: hidden; }
 .lib__images img, .lib__images .ph { width: 100%; height: auto; display: block; border-radius: 6px; }
 .lib__images figcaption { margin-top: 6px; }
 .lib__images.is-single { grid-template-columns: 1fr; }
+.lib__images figure.is-wide { grid-column: 1 / -1; }
 
 /* ---------- 모바일 ---------- */
 @media (max-width: 640px) {
