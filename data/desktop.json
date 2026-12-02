@@ -107,7 +107,7 @@
         {
           "id": "ai-agent",
           "name": "AI Agent",
-          "description": "여러 AI 에이전트가 협업하는 서비스"
+          "description": "AI가 반복 업무를 맡아 처리하는 서비스·앱"
         },
         {
           "id": "llm",
@@ -180,6 +180,61 @@
           ]
         },
         {
+          "id": "receipt-ocr",
+          "area": "ai-agent",
+          "name": "영수증 OCR",
+          "subtitle": "회사 제출용 경비 정리 자동화",
+          "file": "main.py",
+          "icon": "assets/icons/projects/receipt-ocr.svg",
+          "color": "#1f4fd8",
+          "kind": "데스크톱 앱 · AI 코딩 에이전트 협업",
+          "date": "2026.12",
+          "role": "",
+          "summary": "영수증 사진을 AI가 읽어 상호명·날짜·품목·금액을 구조화하고, 사람이 검수한 뒤 회사에 낼 PDF·Excel로 내보내는 데스크톱 프로그램",
+          "highlights": [
+            "OpenAI Vision + Structured Outputs(strict JSON 스키마)로 영수증 1장당 1회 호출, 못 읽은 값은 추측 없이 비움",
+            "OpenCV로 종이 영역만 자동 크롭 → 긴 변 2048px·JPEG 85로 줄여 전송해 정확도와 비용을 함께 관리",
+            "대기 → 검토 → 확인 → 완료 상태 흐름: 빈 필드·날짜 형식·합계 불일치·수량×단가 오류를 경고색으로 짚고, 사람이 확인한 영수증만 내보내기",
+            "Excel(요약·품목 상세, SUM 합계) / A4 PDF(요약 표 + 영수증별 품목 표 + 원본 사진) 내보내기",
+            "ZIP 경로 조작 차단·용량 제한, API 키는 메모리에만 보관, wx 비의존 로직 분리 후 pytest 35개(외부 API mock)",
+            "SPEC.md(단계별 명세)와 CLAUDE.md(작업 규칙)를 먼저 쓰고 AI 코딩 에이전트에게 단계별 구현을 맡겨 검수"
+          ],
+          "result": "",
+          "stack": [
+            "OpenAI Vision",
+            "Structured Outputs",
+            "OpenCV",
+            "wxPython",
+            "ReportLab",
+            "openpyxl",
+            "pytest"
+          ],
+          "links": [
+            {
+              "label": "코드 보기",
+              "href": "https://github.com/rayoon-h/nvidia-ai-campus/tree/main/ai-agent/receipt-ocr"
+            },
+            {
+              "label": "구현 명세",
+              "href": "https://github.com/rayoon-h/nvidia-ai-campus/blob/main/ai-agent/receipt-ocr/SPEC.md"
+            }
+          ],
+          "thumbnail": "assets/work/receipt-1.jpg",
+          "images": [
+            {
+              "src": "assets/work/receipt-1.jpg",
+              "caption": "입력 예시 1 (개인·결제 정보 가림)",
+              "ratio": "1100/1512"
+            },
+            {
+              "src": "assets/work/receipt-2.jpg",
+              "caption": "입력 예시 2 (개인·결제 정보 가림)",
+              "ratio": "899/1600"
+            }
+          ],
+          "number": "02"
+        },
+        {
           "id": "apology-simulator",
           "area": "llm",
           "name": "사과 대작전",
@@ -218,12 +273,12 @@
               "ratio": "1639/597"
             }
           ],
-          "number": "02"
+          "number": "03"
         },
         {
           "id": "ai-conversation-quiz",
           "area": "multimodal",
-          "number": "03",
+          "number": "04",
           "name": "직접 만든 듀오링고",
           "subtitle": "AI 외국어 회화 퀴즈",
           "file": "AI회화퀴즈.app",
@@ -348,7 +403,7 @@
               "ratio": "800/662"
             }
           ],
-          "number": "04"
+          "number": "05"
         },
         {
           "id": "paint-artist",
@@ -392,12 +447,12 @@
               "ratio": "1912/943"
             }
           ],
-          "number": "05"
+          "number": "06"
         },
         {
           "id": "maestro-rush",
           "area": "computer-vision",
-          "number": "06",
+          "number": "07",
           "name": "MAESTRO RUSH",
           "subtitle": "웹캠 오케스트라 지휘 리듬 게임",
           "file": "maestro_rush.py",
@@ -444,7 +499,7 @@
         {
           "id": "mosquito-smash",
           "area": "computer-vision",
-          "number": "07",
+          "number": "08",
           "name": "MOSQUITO SMASH",
           "subtitle": "웹캠 모기잡기 아케이드",
           "file": "mosquito_smash.py",
@@ -490,7 +545,7 @@
         {
           "id": "rps-cam",
           "area": "computer-vision",
-          "number": "08",
+          "number": "09",
           "name": "웹캠 가위바위보",
           "subtitle": "Object Detection 게임",
           "file": "rps_cam.py",
@@ -552,7 +607,7 @@
         {
           "id": "pokemon-lookalike",
           "area": "computer-vision",
-          "number": "09",
+          "number": "10",
           "name": "나와 닮은 포켓몬",
           "subtitle": "나는 어떤 포켓몬을 닮았을까?",
           "file": "pokemon_lookalike.ipynb",
@@ -631,7 +686,7 @@
               "ratio": "936/619"
             }
           ],
-          "number": "10"
+          "number": "11"
         }
       ]
     },
