@@ -123,6 +123,11 @@
           "id": "computer-vision",
           "name": "Computer Vision",
           "description": "카메라로 사람과 손, 도형을 인식하는 게임·모델"
+        },
+        {
+          "id": "games",
+          "name": "Games",
+          "description": "여러 명이 각자 기기로 접속해 함께 하는 실시간 웹 게임"
         }
       ],
       "projects": [
@@ -712,6 +717,141 @@
             }
           ],
           "number": "11"
+        },
+        {
+          "id": "friday-559",
+          "area": "games",
+          "name": "폭탄 돌리기: 금요일 5시 59분",
+          "subtitle": "2~10인 원형 블록깨기 배틀",
+          "file": "friday-559",
+          "icon": "assets/icons/projects/friday-559.svg",
+          "color": "#ffd23f",
+          "kind": "취미 프로젝트 · 실시간 멀티플레이 웹 게임",
+          "date": "2026.12",
+          "role": "",
+          "summary": "부장님이 던진 업무 폭탄을 서로 떠넘기는 360도 원형 블록깨기 배틀. 주소 하나만 공유하면 2~10명이 각자 PC·휴대폰으로 접속해 함께 플레이",
+          "highlights": [
+            "블록깨기의 '아래 패들·위 블록' 구조를 원탁(360도 아레나)으로 바꾸고, 직장 풍자 이야기(야근·책임 전가·회식 벌칙)를 게임 요소에 1:1로 대응",
+            "외부 패키지 없이 Node.js로 WebSocket을 직접 구현. 판정은 서버가 유일한 심판, 화면은 입력만 보내고 받은 상태를 그림",
+            "같은 판정 코드(shared/)를 서버와 브라우저가 함께 써서, GitHub Pages 체험판에서는 서버 없이 봇과 그대로 대전",
+            "세 가지 실행 형태: 같은 와이파이(방장 PC 한 대), Render 호스팅(인터넷), 웹 체험판(혼자+봇)",
+            "아이템 10종·함정 4종·부장님 지시(전원 좌우 반전·정전 등)·탈락자 복수·재접속 시 자리 복구·자리 비움 시 봇 대체",
+            "그림은 Canvas, 소리는 Web Audio로 파일 없이 합성. 봇끼리 모든 인원수 × 요일을 돌리는 점검 스크립트(npm test)"
+          ],
+          "result": "Render에 배포해 주소만 공유하면 바로 같이 플레이 · 한 라운드 최대 1분 30초, 한 판 약 2·5·9분",
+          "stack": [
+            "Node.js",
+            "WebSocket(직접 구현)",
+            "Canvas",
+            "Web Audio",
+            "Render"
+          ],
+          "links": [
+            {
+              "label": "Live (같이 플레이)",
+              "href": "https://friday-559.onrender.com"
+            },
+            {
+              "label": "혼자 체험",
+              "href": "https://rayoon-h.github.io/nvidia-ai-campus/games/friday-559/web/"
+            },
+            {
+              "label": "코드 보기",
+              "href": "https://github.com/rayoon-h/nvidia-ai-campus/tree/main/games/friday-559"
+            },
+            {
+              "label": "기획서(PRD)",
+              "href": "https://github.com/rayoon-h/nvidia-ai-campus/blob/main/games/friday-559/PRD.md"
+            }
+          ],
+          "thumbnail": "assets/work/friday-play.jpg",
+          "images": [
+            {
+              "src": "assets/work/friday-play.jpg",
+              "caption": "6인 대전 — 폭탄을 쳐 내며 '책임 전가!'",
+              "ratio": "1280/760",
+              "wide": true
+            },
+            {
+              "src": "assets/work/friday-title.jpg",
+              "caption": "첫 화면 — 금요일 5:58, 받는 사람이 야근",
+              "ratio": "1280/760"
+            },
+            {
+              "src": "assets/work/friday-order.jpg",
+              "caption": "부장 지시: 폭탄 1.4배속 — 멘탈 1칸 남은 위기",
+              "ratio": "1280/760"
+            }
+          ],
+          "number": "12"
+        },
+        {
+          "id": "will-dice",
+          "area": "games",
+          "name": "회장님의 유언장",
+          "subtitle": "3~6인 실시간 막장 드라마 주사위 배틀",
+          "file": "will-dice",
+          "icon": "assets/icons/projects/will-dice.svg",
+          "color": "#7a1f2b",
+          "kind": "과정 과제 확장 · 실시간 멀티플레이 웹 게임",
+          "date": "2026.12",
+          "role": "",
+          "summary": "파이썬 OOP 과정의 1인용 Dice Battle을 뼈대로, 재벌가 상속 전쟁을 배경으로 여러 명이 방 코드로 모여 동시에 주사위를 굴리는 실시간 게임. 한 판 4라운드, 약 3분",
+          "highlights": [
+            "원본의 핵심 재미 '캐릭터마다 주사위를 읽는 법이 다르다'를 살려 역할 9종(장남·장녀·데릴사위·새어머니…)마다 주사위 개수와 눈금 해석을 다르게 설계",
+            "반전 구조: 3라운드 뒤 회장님이 나타나 판마다 바뀌는 심사 기준(예: 뒤통수치는 놈)을 공개 → 지분을 많이 뺏은 사람과 깨끗하게 논 사람 중 누가 이길지 판결 전까지 모름",
+            "주사위와 판정은 전부 서버에서. 회장님의 기준과 괘씸 점수는 공개 시점 전에는 브라우저로 보내지 않아 화면 조작으로 미리 볼 수 없음",
+            "Node 기본 모듈만으로 서버 구현, 실시간 통신은 SSE(서버→브라우저) + POST(브라우저→서버). 방 코드·초대 링크·AI 빈자리 채우기·재접속",
+            "규칙 엔진(engine.js)을 화면·네트워크와 분리해 봇끼리 수천 판 시뮬레이션으로 한 판 길이와 판결 수치 조정, 브라우저 3개 자동 대전 테스트"
+          ],
+          "result": "Render에 배포 · 혼자 들어가도 AI 가족이 빈자리를 채워 바로 한 판",
+          "stack": [
+            "Node.js",
+            "SSE",
+            "JavaScript",
+            "Playwright 테스트",
+            "Render"
+          ],
+          "links": [
+            {
+              "label": "Live",
+              "href": "https://will-dice.onrender.com"
+            },
+            {
+              "label": "코드 보기",
+              "href": "https://github.com/rayoon-h/nvidia-ai-campus/tree/main/games/will-dice"
+            },
+            {
+              "label": "기획서(PRD)",
+              "href": "https://github.com/rayoon-h/nvidia-ai-campus/blob/main/games/will-dice/PRD.md"
+            }
+          ],
+          "thumbnail": "assets/work/will-reveal.jpg",
+          "images": [
+            {
+              "src": "assets/work/will-reveal.jpg",
+              "caption": "3라운드 뒤 반전 — 회장님의 심사 기준 공개",
+              "ratio": "1280/760",
+              "wide": true
+            },
+            {
+              "src": "assets/work/will-round.jpg",
+              "caption": "라운드 진행 — 행동 고르고 주사위 던지기",
+              "ratio": "1280/760"
+            },
+            {
+              "src": "assets/work/will-verdict.jpg",
+              "caption": "최종 판결 — 상속자 결정",
+              "ratio": "1280/760"
+            },
+            {
+              "src": "assets/work/will-roles.jpg",
+              "caption": "대기실 — 역할 9종, 역할마다 주사위 해석이 다름",
+              "ratio": "1280/760",
+              "wide": true
+            }
+          ],
+          "number": "13"
         }
       ]
     },
