@@ -347,3 +347,12 @@ body.has-window { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
 }
+
+/* 프로젝트 성과 강조: 수상 배지와 큰 숫자 */
+.lib__award { display: inline-block; margin: 6px 0 0; padding: 3px 10px; border-radius: 999px; background: #fff4d6; color: #8a5a00; font-size: 13px; font-weight: 700; }
+.lib__stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin: 4px 0 18px; }
+.lib__stat { min-width: 0; display: flex; flex-direction: column-reverse; gap: 2px; padding: 12px 14px; border: 1px solid #e6e6e6; border-radius: 12px; background: #fafafa; }
+.lib__stat dd { margin: 0; white-space: nowrap; font-size: 18px; font-weight: 700; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; color: #111; }
+.lib__stat dt { font-size: 12px; color: #6b7280; }
+.lib__stat.is-accent { background: #fdf0f0; border-color: #f3c7c9; }
+.lib__stat.is-accent dd { color: #c4262e; font-size: 22px; }

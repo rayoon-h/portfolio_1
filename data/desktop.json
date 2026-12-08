@@ -94,6 +94,7 @@
       "body": [
         "문제를 정의하고, AI로 풀 수 있는 형태로 설계해, 실제로 돌아가는 서비스까지 만드는 AI PM입니다.",
         "NVIDIA AI Campus · K-디지털 트레이닝 AI코어 엔지니어 AX과정",
+        "주요 성과: ShiftStocks 모의투자 대회 55명 중 1위 (+8,248.73%)",
         "메일: {email}"
       ],
       "heading": "Rayoon Hyung 형나윤",
@@ -132,9 +133,90 @@
       ],
       "projects": [
         {
+          "id": "shiftstocks-bot",
+          "area": "ai-agent",
+          "name": "ShiftStocks 모의투자 봇",
+          "subtitle": "뉴스를 읽고 30초 안에 사고파는 자동 투자 봇",
+          "file": "bot.py",
+          "icon": "assets/icons/projects/shiftstocks-bot.svg",
+          "color": "#c4262e",
+          "award": "🏆 투자대회 2 · 55명 중 1위",
+          "kind": "과정 실전 대회 · Claude·Claude Code와 하루 만에 개발",
+          "date": "2026.12",
+          "role": "",
+          "summary": "모의 주식 대회에서 분기마다 기사 8건을 본문 결론까지 읽고, 가장 크게 오를 한 종목을 골라 화면 버튼으로 사고파는 파이썬 봇. 30초 대회에서 1,000만 원을 8억 3,487만 원으로 불려 55명 중 1위",
+          "stats": [
+            {
+              "value": "+8,248.73%",
+              "label": "최종 수익률",
+              "accent": true
+            },
+            {
+              "value": "55명 중 1위",
+              "label": "최종 순위",
+              "accent": true
+            },
+            {
+              "value": "8억 3,487만 원",
+              "label": "최종 자산 (시작 1,000만)"
+            },
+            {
+              "value": "8 / 8분기",
+              "label": "수익 낸 분기"
+            }
+          ],
+          "highlights": [
+            "대회 중 Claude·LLM API 사용 금지 조건 → 판단은 파이썬 표준 라이브러리로 만든 규칙표와 단어 모델로만. 기사 8건(약 8,400자) 판단 0.03초, 주문까지 1~5초",
+            "반전형 기사 판정: 본문 네 번째 문단이 '그러나·다만'으로 시작하면 제목을 버리고 그 뒤 결론으로 방향 결정 (연습 47건 중 44건 적중, 제목만 볼 때 48건 중 10건)",
+            "종목 점수 = 회사 기사 효과 + 섹터 기사 효과(±90% 제한) → 가장 크게 오를 1종목에 전액, 매 분기 다시 선택. 지난 대회에서 본 기사는 그때의 실제 등락을 재사용",
+            "연습 33판(131분기)을 수집해 기사 틀 149개 규칙표와 판 분리 백테스트, 참가자 10·30명 모의 대회로 방식별 1등 확률 비교",
+            "순위표의 분기 수익률을 종목 등락과 대조해 상위권 참가자의 보유 종목을 역산하고, 남의 전략도 기록으로 재생해 검증한 뒤에만 반영",
+            "역할 나눔: 기사 읽기·판단·매매는 봇, 분기 마감은 사람. 시간이 5초 남으면 봇이 대신 마감하는 안전장치"
+          ],
+          "result": "오전 대회 두 번은 주문 0건(0%) → 원인을 찾아 전제와 합격 기준을 '모든 분기 주문 체결'로 다시 세우고, 오후 30초 대회에서 +8,248.73%로 55명 중 1위",
+          "stack": [
+            "Python",
+            "Playwright",
+            "규칙 엔진",
+            "단어 모델",
+            "백테스트",
+            "Claude Code"
+          ],
+          "links": [
+            {
+              "label": "개발 기록 보기",
+              "href": "work/shiftstocks-record/"
+            },
+            {
+              "label": "코드 보기",
+              "href": "https://github.com/rayoon-h/nvidia-ai-campus/tree/main/ai-agent/shiftstocks-bot"
+            },
+            {
+              "label": "요구사항(PRD)",
+              "href": "https://github.com/rayoon-h/nvidia-ai-campus/blob/main/ai-agent/shiftstocks-bot/PRD.md"
+            }
+          ],
+          "thumbnail": "assets/work/stocks-chart.png",
+          "images": [
+            {
+              "src": "assets/work/stocks-chart.png",
+              "caption": "분기마다 다시 고른 한 종목으로 누적 수익률이 계속 커짐 — 8분기 중 6분기 1위",
+              "ratio": "1280/640",
+              "wide": true
+            },
+            {
+              "src": "assets/work/stocks-result.png",
+              "caption": "대회 최종 화면 — 55명 중 1위 (다른 참가자 이름은 가림)",
+              "ratio": "1092/1110",
+              "wide": true
+            }
+          ],
+          "number": "01"
+        },
+        {
           "id": "vibecast",
           "area": "ai-agent",
-          "number": "01",
+          "number": "02",
           "name": "VibeCast",
           "subtitle": "멀티 에이전트 크리에이터 스튜디오",
           "file": "VibeCast.app",
@@ -262,7 +344,7 @@
               "ratio": "995/1260"
             }
           ],
-          "number": "02"
+          "number": "03"
         },
         {
           "id": "apology-simulator",
@@ -303,12 +385,12 @@
               "ratio": "1639/597"
             }
           ],
-          "number": "03"
+          "number": "04"
         },
         {
           "id": "ai-conversation-quiz",
           "area": "multimodal",
-          "number": "04",
+          "number": "05",
           "name": "직접 만든 듀오링고",
           "subtitle": "AI 외국어 회화 퀴즈",
           "file": "AI회화퀴즈.app",
@@ -433,7 +515,7 @@
               "ratio": "800/662"
             }
           ],
-          "number": "05"
+          "number": "06"
         },
         {
           "id": "paint-artist",
@@ -477,12 +559,12 @@
               "ratio": "1912/943"
             }
           ],
-          "number": "06"
+          "number": "07"
         },
         {
           "id": "maestro-rush",
           "area": "computer-vision",
-          "number": "07",
+          "number": "08",
           "name": "MAESTRO RUSH",
           "subtitle": "웹캠 오케스트라 지휘 리듬 게임",
           "file": "maestro_rush.py",
@@ -529,7 +611,7 @@
         {
           "id": "mosquito-smash",
           "area": "computer-vision",
-          "number": "08",
+          "number": "09",
           "name": "MOSQUITO SMASH",
           "subtitle": "웹캠 모기잡기 아케이드",
           "file": "mosquito_smash.py",
@@ -575,7 +657,7 @@
         {
           "id": "rps-cam",
           "area": "computer-vision",
-          "number": "09",
+          "number": "10",
           "name": "웹캠 가위바위보",
           "subtitle": "Object Detection 게임",
           "file": "rps_cam.py",
@@ -637,7 +719,7 @@
         {
           "id": "pokemon-lookalike",
           "area": "computer-vision",
-          "number": "10",
+          "number": "11",
           "name": "나와 닮은 포켓몬",
           "subtitle": "나는 어떤 포켓몬을 닮았을까?",
           "file": "pokemon_lookalike.ipynb",
@@ -716,7 +798,7 @@
               "ratio": "936/619"
             }
           ],
-          "number": "11"
+          "number": "12"
         },
         {
           "id": "friday-559",
@@ -783,7 +865,7 @@
               "ratio": "1280/760"
             }
           ],
-          "number": "12"
+          "number": "13"
         },
         {
           "id": "will-dice",
@@ -851,7 +933,7 @@
               "wide": true
             }
           ],
-          "number": "13"
+          "number": "14"
         }
       ]
     },
