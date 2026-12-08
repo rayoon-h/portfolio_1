@@ -579,9 +579,19 @@ function renderProject(p, area) {
   const h = el('h3', 'lib__title', p.name);
   if (p.subtitle) h.append(el('span', 'lib__sub', ' ' + p.subtitle));
   titles.append(eyebrow, h);
+  if (p.award) titles.append(el('p', 'lib__award', p.award));
   head.append(icon, titles);
   main.append(head, el('p', 'lib__summary', p.summary));
   main.append(el('p', 'lib__meta', [p.kind, p.date].filter(Boolean).join(' · ')));
+  if (p.stats && p.stats.length) {
+    const row = el('dl', 'lib__stats');
+    for (const st of p.stats) {
+      const cell = el('div', 'lib__stat' + (st.accent ? ' is-accent' : ''));
+      cell.append(el('dt', '', st.label), el('dd', '', st.value));
+      row.append(cell);
+    }
+    main.append(row);
+  }
   if (p.role) { const r = el('p', 'lib__role'); r.append(el('b', '', '역할 '), p.role); main.append(r); }
 
   if (p.highlights && p.highlights.length) {
